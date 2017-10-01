@@ -1,4 +1,5 @@
 Welcome to the slimp wiki!
+
 Il gruppo slimp Software Libero IMperia e Provincia è un gruppo etereogeneo di persone interessate al software che rispetta le quattro libertà (https://it.wikipedia.org/wiki/Software_libero#Le_.22quattro_libert.C3.A0.22)
 
 Le "quattro libertà"
@@ -15,3 +16,8 @@ Libertà di ridistribuire copie del programma in modo da aiutare il prossimo.
 #     Libertà 3
 Libertà di migliorare il programma e di distribuirne pubblicamente i miglioramenti, in modo tale che tutta la comunità ne tragga beneficio.[6] Questa libertà comprende quella di usare e rilasciare le versioni modificate come software libero. Una licenza libera può anche permettere altri modi di distribuzione; insomma, non c'è l'obbligo che si tratti di una licenza con copyleft. Tuttavia, una licenza che imponesse che le versioni modificate non siano libere non si può categorizzare come licenza libera.
 
+# Link utili
+
+telegram         [slimp](https://t.me/gnuslimp)
+Irc              #slimp su freenode
+mailing list     slimp@googlegroups.com
