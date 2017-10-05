@@ -16,6 +16,13 @@ Libertà di ridistribuire copie del programma in modo da aiutare il prossimo.
 #     Libertà 3
 Libertà di migliorare il programma e di distribuirne pubblicamente i miglioramenti, in modo tale che tutta la comunità ne tragga beneficio.[6] Questa libertà comprende quella di usare e rilasciare le versioni modificate come software libero. Una licenza libera può anche permettere altri modi di distribuzione; insomma, non c'è l'obbligo che si tratti di una licenza con copyleft. Tuttavia, una licenza che imponesse che le versioni modificate non siano libere non si può categorizzare come licenza libera.
 
+# Dove ci troviamo
+Spesso ci troviamo nella Libreria Ragazzi in Via Giovanni Amendola, 24, 18100 Imperia IM
+https://osm.org/go/xXaexTWHY--?m=
+ 
+Gli incontri vengono segnalati sia su telegram che nella mailinglist
+
+
 # Link utili
 
 telegram         [slimp](https://t.me/gnuslimp)
